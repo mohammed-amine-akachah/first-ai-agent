@@ -9,6 +9,6 @@ def addition(entree: str) -> float:
 
 
 @tool
-def celsius_to_fahrenheit(celsius: float) -> float:
+def celsius_to_fahrenheit(entree: str) -> float:
     """Convertit une température de degrés Celsius en degrés Fahrenheit. L'entrée est un nombre, par exemple '25'. À utiliser quand on demande une conversion de °C vers °F."""
-    return celsius * 9 / 5 + 32
+    return float(entree) * 9 / 5 + 32

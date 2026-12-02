@@ -13,7 +13,7 @@ resultat = addition.invoke({"entree": "12,8"})
 print("12 + 8 =", resultat)
 logging.info("addition : %s", resultat)
 
-resultat = celsius_to_fahrenheit.invoke({"celsius": 25})
+resultat = celsius_to_fahrenheit.invoke({"entree": "25"})
 print("25°C =", resultat, "°F")
 logging.info("celsius_to_fahrenheit : %s", resultat)
 logging.info("Fin")

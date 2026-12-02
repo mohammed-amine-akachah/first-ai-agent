@@ -1,4 +1,4 @@
-import logging
+﻿import logging
 import os
 
 from dotenv import load_dotenv
@@ -30,6 +30,6 @@ def poser(question):
     logging.info("Question traitée : %s", question)
 
 
-poser("Je m'appelle Amine.")
+poser("Je m'appelle Sam.")
 poser("Quel est mon prénom ?")
 logging.info("Fin")
