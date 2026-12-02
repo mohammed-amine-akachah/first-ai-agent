@@ -35,3 +35,6 @@ py practical_test.py   # chained questions and multi-tool request
 ## Result
 
 The agent uses two tools (`addition`, `celsius_to_fahrenheit`), keeps the conversation context in memory, and can chain several tools in a single instruction (for example: 5 + 7, then convert 12 to Fahrenheit = 53.6).
+## License
+
+MIT, see [LICENSE](LICENSE).
