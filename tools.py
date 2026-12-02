@@ -2,12 +2,13 @@ from langchain_core.tools import tool
 
 
 @tool
-def addition(a: float, b: float) -> float:
-    """Additionne deux nombres a et b et retourne leur somme. À utiliser pour tout calcul d'addition."""
-    return a + b
+def addition(entree: str) -> float:
+    """Additionne deux nombres. L'entrée est une chaîne 'a,b', par exemple '12,8'. À utiliser pour tout calcul d'addition."""
+    a, b = entree.split(",")
+    return float(a) + float(b)
 
 
 @tool
 def celsius_to_fahrenheit(celsius: float) -> float:
-    """Convertit une température de degrés Celsius en degrés Fahrenheit. À utiliser quand on demande une conversion de °C vers °F."""
+    """Convertit une température de degrés Celsius en degrés Fahrenheit. L'entrée est un nombre, par exemple '25'. À utiliser quand on demande une conversion de °C vers °F."""
     return celsius * 9 / 5 + 32

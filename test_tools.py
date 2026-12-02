@@ -9,7 +9,7 @@ logging.basicConfig(
 )
 
 logging.info("Début : test des Tools")
-resultat = addition.invoke({"a": 12, "b": 8})
+resultat = addition.invoke({"entree": "12,8"})
 print("12 + 8 =", resultat)
 logging.info("addition : %s", resultat)
 
